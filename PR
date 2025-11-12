@@ -1,0 +1,29 @@
+- Naziv branch-a i PR-a su jasni i smisleni  
+- Opis PR-a objasnjava svrhu i kontekst promjena  
+- Promjene su fokusirane na jednu funkcionalnost, nije sve i svasta
+
+
+- Kod je citljiv i lako razumljiv, nema nepotrebnih slozenosti
+- Nema dupliranog ili nepotrebnog koda  
+- Imena varijabli, metoda i klasa su jasna i konzistentna  
+- Metode su kratke i rade samo jednu stvar
+- Komentari su koristeni samo tamo gde je potrebno, pokusavamo sve komentare preko imena varijabli obaviti
+
+
+- Kod radi ono što opis PR-a kaže  
+- Rubni slucajevi su pokriveni
+- Validacija ulaznih podataka postoji gde je potrebna  
+- Nema potencijalnih izuzetaka koji nisu obradjeni  
+- Testovi postoje i prolaze  (ako su potrebni)
+
+
+- Postuje se postojeca struktura projekta
+- Nove klase/metode su na odgovarajucem mestu u solutionu  
+- Koristi se postojeca logika/helperi umesto dupliciranja  
+- Održan je konzistentan stil formatiranja
+
+
+- Nema osjetljivih podataka u logovima ili exception porukama  
+- Parametri u upitima su parametrizirani (SQL injection zastita)  
+- Nema hardkodiranih lozinki, tokena, URL-ova, niti magic numbersa
+- Exception handling ne skriva bitne informacije 
